@@ -1,3 +1,5 @@
+
+
 # Github Stars to Pinboard ![Tests Status](https://github.com/aortbals/github-stars-to-pinboard/workflows/Tests/badge.svg)
 
 `github-stars-to-pinboard` is a command line utility for syncing GitHub starred repos to Pinboard.
@@ -40,7 +42,7 @@ Run it daily as a cronjob, outputting the logs to a file:
 
 ### Config file
 
-`github-stars-to-pinboard` writes a `.gstp-config` file to your home directory. This file tracks the last starred repos that we're processed.
+`github-stars-to-pinboard` writes a `.gstp-config` file to your home directory. This file tracks the last starred repos that were processed.
 
 ## Development
 
